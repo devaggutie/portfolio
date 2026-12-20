@@ -1,0 +1,38 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: color 200ms ease-out, background-color 200ms ease-out,
+    border-color 200ms ease-out;
+}
+
+.toggle:hover {
+  background: var(--bg);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Icon visibility driven by [data-theme] — no hydration mismatch */
+.sun {
+  display: none;
+}
+
+.moon {
+  display: block;
+}
+
+[data-theme="light"] .sun {
+  display: block;
+}
+
+[data-theme="light"] .moon {
+  display: none;
+}
