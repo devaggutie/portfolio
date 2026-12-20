@@ -1,70 +1,69 @@
 import Image from "next/image";
-import ThemeToggle from "@/components/ThemeToggle";
 import Reveal from "@/components/Reveal";
 import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <header className={styles.header}>
-        <span className={styles.name}>Portfolio</span>
-        <ThemeToggle />
-      </header>
-      <main className={styles.main}>
+    <>
+      <section className={styles.hero}>
         <Reveal>
-          <span className="eyebrow">Design system preview</span>
-          <h1>Motion with restraint</h1>
+          <span className="eyebrow">Front-end developer</span>
+          <h1>Building accessible, considered web experiences</h1>
           <p className="measure">
-            Every transition moves{" "}
-            <strong>transform or opacity only</strong>, at 200ms ease-out. Hover
-            states mirror keyboard focus exactly, and the entire system switches
-            off under{" "}
-            <code className={styles.code}>prefers-reduced-motion</code> while
-            color changes remain.
+            Placeholder intro — real headline lands in the content pass. The
+            shell above and below this page is live: theme toggle, skip link,
+            keyboard nav, and the motion system are all working.
+          </p>
+        </Reveal>
+      </section>
+
+      <section id="work" className={styles.section} aria-labelledby="work-heading">
+        <Reveal>
+          <span className="eyebrow">Selected work</span>
+          <h2 id="work-heading">Case studies coming soon</h2>
+          <p className="measure">
+            Three projects will live here as full case studies — problem,
+            design decisions, engineering decisions, results.
           </p>
         </Reveal>
 
         <Reveal className={styles.grid}>
-          <a href="#card" className={`${styles.card} hover-lift`}>
-            <div className={styles.cardMedia}>
-              <Image
-                className="hover-grow"
-                src="/next.svg"
-                alt=""
-                width={64}
-                height={64}
-                unoptimized
-              />
-            </div>
-            <h3>Card lift + image grow</h3>
-            <p>Hover or focus this card: it rises 4px, the image scales 1.02.</p>
-            <span className={`${styles.arrow} hover-nudge`} aria-hidden="true">
-              →
-            </span>
-          </a>
-
-          <div className={styles.card}>
-            <h3>Underline grow</h3>
-            <p>
-              <a href="#link" className="link-underline">
-                This link
-            </a>{" "}
-              draws its underline from the left on hover and on focus.
-            </p>
-            <button type="button" className={styles.button}>
-              Color-deepen button
-            </button>
-          </div>
+          {[1, 2, 3].map((n) => (
+            <a key={n} href="#work" className={`${styles.card} hover-lift`}>
+              <div className={styles.cardMedia}>
+                <Image
+                  className="hover-grow"
+                  src="/window.svg"
+                  alt=""
+                  width={56}
+                  height={56}
+                  unoptimized
+                />
+              </div>
+              <h3>Project {n}</h3>
+              <p>Placeholder card — replaced by real case studies.</p>
+              <span className={`${styles.arrow} hover-nudge`} aria-hidden="true">
+                →
+              </span>
+            </a>
+          ))}
         </Reveal>
+      </section>
 
+      <section
+        id="about"
+        className={styles.section}
+        aria-labelledby="about-heading"
+      >
         <Reveal>
+          <span className="eyebrow">About</span>
+          <h2 id="about-heading">Short bio placeholder</h2>
           <p className="measure">
-            Sections above reveal with a fade and an 8px rise as they enter the
-            viewport — but they are fully visible without JavaScript, and
-            statically visible when motion is reduced.
+            A few sentences about background and what comes next. Education and
+            experience details stay consistent with the resume.
           </p>
         </Reveal>
-      </main>
-    </div>
+      </section>
+    </>
   );
 }

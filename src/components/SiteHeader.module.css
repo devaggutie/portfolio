@@ -1,0 +1,41 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+}
+
+.name {
+  font-weight: 800;
+  font-size: 1.125rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navLink {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 200ms ease-out;
+}
+
+.navLink:hover,
+.navLink:focus-visible {
+  color: var(--accent);
+}
+
+@media (max-width: 400px) {
+  .nav {
+    gap: 1rem;
+  }
+}
