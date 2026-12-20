@@ -21,58 +21,22 @@
 .main {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 1rem;
-  max-width: 42rem;
   margin-top: 3rem;
-}
-
-.main h1 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--text);
+  padding-bottom: 4rem;
 }
 
 .main p {
-  line-height: 1.6;
   color: var(--muted);
 }
 
-.main a {
+.inlineLink {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.main a:hover {
+.inlineLink:hover {
   color: var(--accent-hover);
-}
-
-.swatches {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 1rem;
-}
-
-.swatch {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.75rem;
-  background: var(--surface);
-  border-radius: 8px;
-  font-size: 0.875rem;
-  color: var(--text);
-}
-
-.chip {
-  width: 1.25rem;
-  height: 1.25rem;
-  border-radius: 4px;
-  border: 1px solid rgb(0 0 0 / 10%);
-}
-
-.sample {
-  margin-top: 1rem;
 }
