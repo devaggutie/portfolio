@@ -4,8 +4,9 @@ import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Front-end developer portfolio",
+  title: "Agustin Gutierrez — Front-end Developer",
+  description:
+    "Front-end developer building accessible, responsive web experiences with React and Next.js.",
 };
 
 /* Runs before first paint: sets data-theme from localStorage,

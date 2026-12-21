@@ -6,7 +6,7 @@ export default function SiteHeader() {
   return (
     <header className={styles.header}>
       <Link href="/" className={styles.name}>
-        Portfolio
+        Agustin Gutierrez
       </Link>
       <nav className={styles.nav} aria-label="Main">
         <Link href="/#work" className={styles.navLink}>
